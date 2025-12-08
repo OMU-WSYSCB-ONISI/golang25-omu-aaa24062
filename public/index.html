@@ -1,1 +1,78 @@
-Sample Test File over Golang http.FileServer
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <title>動く時計</title>
+    <script>
+        function updateClock() {
+            // 現在時刻を取得
+            var now = new Date();
+            var hours = now.getHours();
+            var minutes = now.getMinutes();
+            var seconds = now.getSeconds();
+            
+            // 1桁の場合は0を付ける
+            if (hours < 10) hours = '0' + hours;
+            if (minutes < 10) minutes = '0' + minutes;
+            if (seconds < 10) seconds = '0' + seconds;
+            
+            // 時刻を表示
+            var timeString = hours + ':' + minutes + ':' + seconds;
+            document.getElementById('clock').innerHTML = timeString;
+        }
+        
+        // 1秒ごとにupdateClock関数を実行
+        setInterval(updateClock, 1000);
+        
+        // ページ読み込み時に即座に表示
+        window.onload = updateClock;
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phase 0-1: HTML基礎確認</title>
+</head>
+<body>
+    <h1>現在時刻</h1>
+    <div id="clock" style="font-size: 64px; font-weight: bold; color: green;background-color: lightgray;">
+        00:00:00
+    </div>
+    
+    <!-- 画像を挿入 -->
+    <img src="Webチョコレート.jpg" width="400" alt="おすすめの食べ物の写真">
+    <h1>🌐 Phase 0-1: HTML基礎確認</h1>
+    <div>
+        <h2>📝 課題1: 自己紹介セクション作成</h2>
+        <p><strong>指示:</strong> 下記のHTMLコメント部分に、あなたの自己紹介を書いてください。</p>
+       
+        <h3>自己紹介</h3>
+        <p>名前: 古賀咲希</p>
+        <p>職業: 大学生</p>
+        <p>趣味: ドラマ鑑賞</p>
+        
+        <p>✅ 完了したら、この課題は終了です</p>
+    </div>
+    <div>
+        <h2>📋 課題2: リスト作成</h2>
+        <p><strong>指示:</strong> 好きな食べ物を5つ、番号付きリスト（ol）で作成してください。</p>
+        <!-- ここに好きな食べ物のリストを作成してください -->
+        <ol>
+  <li>チョコレート</li>
+  <li>ジェラート</li>
+  <li>ハンバーグ</li>
+  <li>マスカット</li>
+  <li>わらびもち</li>
+</ol>
+    </div>
+    <div>
+        <h2>🔗 課題3: リンク作成</h2>
+        <p><strong>指示:</strong> 以下のリンクを作成してください：</p>
+        <ul>
+            <li><a href="https://www.google.com/" target="_blank">Google(新しいタブで開く)</a></li>
+            <li><a href="https://github.com/" target="_blank">GitHub(新しいタブで開く)</a></li>
+        </ul>
+      <!-- ここにリンクを作成してください -->
+        <a href="second.html">2ページ目へ</a>
+    </div>
+</body>
+</html>
+
